@@ -6,6 +6,7 @@
     <meta name="description" content="侯勝宗教授個人網站 - 逢甲大學文化與社會創新在職學位學程特聘教授">
     <title>侯勝宗教授 | Professor Sheng-Tsung Hou | 侯勝宗教授</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/column-database.css">
 </head>
 <body>
     <!-- 導航列 -->
@@ -469,6 +470,44 @@
     <section id="columns" class="section columns-section">
         <div class="container">
             <h2 class="section-title" data-zh="專欄" data-en="Columns" data-ja="コラム">專欄</h2>
+            <div class="shcol-db" id="column-database" aria-labelledby="shcol-title">
+              <div class="shcol-intro">
+                <div>
+                  <h3 id="shcol-title" class="shcol-title">專欄文章資料庫</h3>
+                  <p id="shcol-intro">搜尋侯勝宗教授歷年已公開發表的文章，依主題、媒體與年份探索，並閱讀媒體原文。</p>
+                </div>
+                <div class="shcol-stat"><strong id="shcol-total">—</strong><span id="shcol-stat-label">篇公開作品</span></div>
+              </div>
+              <div class="shcol-controls">
+                <div class="shcol-search">
+                  <label for="shcol-query" id="shcol-query-label">關鍵字搜尋</label>
+                  <div class="shcol-search-field">
+                    <span aria-hidden="true" class="shcol-search-icon">⌕</span>
+                    <input type="search" id="shcol-query" placeholder="搜尋篇名、主題、媒體、年份…" autocomplete="off">
+                  </div>
+                </div>
+                <div class="shcol-filters">
+                  <div><label for="shcol-topic" id="shcol-topic-label">主題</label><select id="shcol-topic"></select></div>
+                  <div><label for="shcol-media" id="shcol-media-label">媒體</label><select id="shcol-media"></select></div>
+                  <div><label for="shcol-year" id="shcol-year-label">年份</label><select id="shcol-year"></select></div>
+                  <div><label for="shcol-sort" id="shcol-sort-label">排序</label><select id="shcol-sort"></select></div>
+                </div>
+              </div>
+              <div class="shcol-results-bar">
+                <p id="shcol-results" role="status" aria-live="polite"></p>
+                <button type="button" id="shcol-reset" class="shcol-reset">清除篩選</button>
+              </div>
+              <div id="shcol-list" class="shcol-list" aria-label="文章搜尋結果"></div>
+              <div id="shcol-empty" class="shcol-empty" hidden></div>
+              <nav class="shcol-pagination" aria-label="文章分頁" id="shcol-pagination" hidden>
+                <button id="shcol-prev" type="button">上一頁</button>
+                <span id="shcol-page"></span>
+                <button id="shcol-next" type="button">下一頁</button>
+              </nav>
+              <p id="shcol-note" class="shcol-note">僅收錄已核實公開發表的文章；部分媒體原文可能需登入，未確認刊期者列於最後。篇名保留原文。資料更新基準：2026-12-12。</p>
+              <noscript>請啟用 JavaScript 以使用文章搜尋及篩選功能。</noscript>
+            </div>
+            <h3 class="shcol-portals-heading" data-zh="媒體專欄入口" data-en="Media column pages" data-ja="媒体のコラム一覧">媒體專欄入口</h3>
             <div class="columns-grid">
                 <div class="column-item">
                     <h3 data-zh="遠見雜誌華人精英" data-en="Global Views Magazine - Chinese Elite" data-ja="遠見雑誌 華人エリート">遠見雜誌華人精英</h3>
@@ -674,6 +713,8 @@
     </footer>
 
     <script src="js/main.js"></script>
+    <script src="js/column-data.js"></script>
+    <script src="js/column-database.js"></script>
     <script src="js/contact.js"></script>
 </body>
 </html>
